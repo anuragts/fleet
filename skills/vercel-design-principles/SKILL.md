@@ -174,6 +174,11 @@ Review in this order:
 Fix the highest-impact systemic problem, render again, and repeat. Deliver the
 result, not the private critique.
 
+Attach screenshots of the result to the chat, with each change marked by a red
+box and arrow. Follow the `ui-screenshots` skill.
+Local: `/Users/anurag/kafka/fleet/skills/ui-screenshots/SKILL.md`. GitHub:
+https://github.com/anuragts/fleet/blob/main/skills/ui-screenshots/SKILL.md.
+
 ## Related guidance and source
 
 Use this with the `design-engineering` skill:

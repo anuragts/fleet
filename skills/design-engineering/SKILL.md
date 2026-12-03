@@ -279,6 +279,13 @@ support.
 - Do not use placeholder text as the only label. Do not hide critical information
   exclusively in a tooltip.
 
+## Screenshots in the chat
+
+Attach screenshots of the UI to the chat, and mark each change with a red box and
+an arrow. Follow the `ui-screenshots` skill.
+Local: `/Users/anurag/kafka/fleet/skills/ui-screenshots/SKILL.md`. GitHub:
+https://github.com/anuragts/fleet/blob/main/skills/ui-screenshots/SKILL.md.
+
 ## Definition of done
 
 - The primary action and hierarchy are obvious in five seconds.
@@ -299,6 +306,8 @@ support.
   unjustified dependency.
 - The result uses the existing design system and is precise enough that a designer
   does not need to correct basic spacing, type, state, or accessibility issues.
+- Screenshots of the result are in the chat, and changes are marked with a red
+  box and arrow.
 
 For the standards and platform research behind the measurable rules, read
 [references/research.md](references/research.md).
