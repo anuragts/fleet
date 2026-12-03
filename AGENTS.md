@@ -59,7 +59,7 @@ Here are my preferences, So we can work more aligned.
 - When making custom components, if a component is repeated to or thrice, make it dry.
 - any is the enemy. Inferred types are our friend. Our systems should adapt to changes, instead of requiring changes everywhere
 - Write TypeScript in ways that Matt Pocock and Theo would be proud of.
-- When working on UI, attach screenshots of what you built to the chat, using Markdown images with absolute paths. When something changed or improved, mark it with a red box and an arrow, and include a before shot when you have one. Read and follow the `ui-screenshots` skill. Local: `/Users/anurag/kafka/fleet/skills/ui-screenshots/SKILL.md`. GitHub: https://github.com/anuragts/fleet/blob/main/skills/ui-screenshots/SKILL.md.
+- When working on UI, attach screenshots of what you built to the chat, using Markdown images with absolute paths. When something changed or improved, including bug fixes, attach a before shot with the problem marked by a red box and an arrow, then a clean after shot. Mark the after shot only when the change is very small. Read and follow the `ui-screenshots` skill. Local: `/Users/anurag/kafka/fleet/skills/ui-screenshots/SKILL.md`. GitHub: https://github.com/anuragts/fleet/blob/main/skills/ui-screenshots/SKILL.md.
 
 ## Questions are read-only.
 A question is a request for an answer, not for changes. If the message opens with "how hard would it be", "what are your thoughts", "why does", "should we", "is it possible", "can X do Y", or otherwise asks rather than instructs: answer it, and do not edit files.

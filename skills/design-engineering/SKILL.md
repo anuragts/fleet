@@ -281,8 +281,8 @@ support.
 
 ## Screenshots in the chat
 
-Attach screenshots of the UI to the chat, and mark each change with a red box and
-an arrow. Follow the `ui-screenshots` skill.
+Attach screenshots of the UI to the chat. For a fix or improvement, mark the
+problem in the before shot with a red box and an arrow, and keep the after clean. Follow the `ui-screenshots` skill.
 Local: `/Users/anurag/kafka/fleet/skills/ui-screenshots/SKILL.md`. GitHub:
 https://github.com/anuragts/fleet/blob/main/skills/ui-screenshots/SKILL.md.
 
@@ -306,8 +306,8 @@ https://github.com/anuragts/fleet/blob/main/skills/ui-screenshots/SKILL.md.
   unjustified dependency.
 - The result uses the existing design system and is precise enough that a designer
   does not need to correct basic spacing, type, state, or accessibility issues.
-- Screenshots of the result are in the chat, and changes are marked with a red
-  box and arrow.
+- Screenshots of the result are in the chat. For fixes, the before shot marks
+  the problem with a red box and arrow.
 
 For the standards and platform research behind the measurable rules, read
 [references/research.md](references/research.md).

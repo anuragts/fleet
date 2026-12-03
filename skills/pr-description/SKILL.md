@@ -23,8 +23,8 @@ Fallback: [GitHub](https://github.com/anuragts/fleet/blob/main/skills/unslop/SKI
   Skip bullets when one sentence already explains the whole PR.
 - Include a material tradeoff or known limitation when one exists.
 - For UI changes, add screenshots: one for new UI, and two for changed or
-  improved UI (before, then the after with the change marked by a red box and
-  an arrow). Follow "In PR descriptions" in
+  improved UI (the before with the problem marked by a red box and an arrow,
+  then a clean after). Follow "In PR descriptions" in
   [ui-screenshots](/Users/anurag/kafka/fleet/skills/ui-screenshots/SKILL.md).
   Fallback: [GitHub](https://github.com/anuragts/fleet/blob/main/skills/ui-screenshots/SKILL.md).
 - End with one short verification line stating what actually passed. Say

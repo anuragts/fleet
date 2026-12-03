@@ -1,6 +1,6 @@
 ---
 name: ui-screenshots
-description: Attach screenshots of UI you built or changed to the chat, marking each change with a red box and an arrow. Use whenever you build, change, polish, fix, or review a web UI and have a way to capture the page, including before and after comparisons.
+description: Attach screenshots of UI you built or changed to the chat. For fixes and improvements, show the before shot with the problem marked by a red box and an arrow, then a clean after shot. Use whenever you build, change, polish, fix, or review a web UI and have a way to capture the page, including before and after comparisons.
 ---
 
 # UI screenshots
@@ -12,14 +12,16 @@ file path.
 
 - New UI: screenshot each meaningful state you built (default, loading,
   empty, error, and so on) and each variant when there are several.
-- Changed or improved UI: mark the change with a red box and an arrow, so the
-  reader finds it without comparing pixels. Attach a before shot when you have
-  one, then the marked after shot.
+- Changed or improved UI, including bug fixes: attach a before shot with the
+  bug or problem marked by a red box and an arrow, then a clean after shot.
+  The before shows what was wrong; the after speaks for itself.
+- Mark the after shot too only when the change is very small, such as a 1px
+  alignment or a subtle color, so the reader would miss it unmarked.
 - Keep the marks out of the code. Draw them in the page right before capture
   and remove them right after:
 
 ```js
-// Box + arrow around the changed element; capture, then run the cleanup line.
+// Box + arrow around the problem (or a tiny change); capture, then run the cleanup line.
 ;((selector) => {
   const r = document.querySelector(selector).getBoundingClientRect()
   const red = '#e11d48'
@@ -36,12 +38,12 @@ file path.
       <line x1="${sx}" y1="${sy}" x2="${ex}" y2="${ey}" stroke="${red}" stroke-width="4" marker-end="url(#agent-arrow)"/>
     </svg>`
   document.body.append(overlay)
-})('<selector of the changed element>')
+})('<selector of the element to mark>')
 // Cleanup: document.getElementById('agent-annotation')?.remove()
 ```
 
 Run it with the browser tool's JavaScript action, scroll the element into
-view first, and run the snippet again for each changed element. If you cannot
+view first, and run the snippet again for each element to mark. If you cannot
 run scripts in the page, mark the screenshot with any image tool you have.
 
 ## In PR descriptions
@@ -49,8 +51,9 @@ run scripts in the page, mark the screenshot with any image tool you have.
 PRs that touch UI carry screenshots in the description:
 
 - New UI: one screenshot of the new UI.
-- Changed or improved UI: two screenshots. First the before, then the after
-  with the change marked by a red box and an arrow.
+- Changed or improved UI, including bug fixes: two screenshots. First the
+  before, with the bug or problem marked by a red box and an arrow, then a
+  clean after. Mark the after too only when the change is very small.
 
 Take the before shot from the base branch, such as the primary checkout or the
 running `main` app, before you switch to the change.
