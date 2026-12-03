@@ -43,3 +43,28 @@ file path.
 Run it with the browser tool's JavaScript action, scroll the element into
 view first, and run the snippet again for each changed element. If you cannot
 run scripts in the page, mark the screenshot with any image tool you have.
+
+## In PR descriptions
+
+PRs that touch UI carry screenshots in the description:
+
+- New UI: one screenshot of the new UI.
+- Changed or improved UI: two screenshots. First the before, then the after
+  with the change marked by a red box and an arrow.
+
+Take the before shot from the base branch, such as the primary checkout or the
+running `main` app, before you switch to the change.
+
+GitHub only renders images it can fetch, so a local path does not work. Upload
+each image and use the URL you get back:
+
+1. Preferred: open the PR edit form in the browser, drop the image into the
+   description field, and copy the `user-attachments` URL that GitHub inserts.
+   Use the `browser-testing` skill to drive the browser. Local:
+   `/Users/anurag/kafka/fleet/skills/browser-testing/SKILL.md`. GitHub:
+   https://github.com/anuragts/fleet/blob/main/skills/browser-testing/SKILL.md.
+2. Fallback: commit the images to an orphan `pr-assets` branch and link them as
+   `https://github.com/<owner>/<repo>/blob/pr-assets/<pr-number>/<name>.png?raw=true`.
+
+Never commit screenshots to the PR branch itself. Put the images under a short
+`Before` / `After` label, after the summary and before the verification line.

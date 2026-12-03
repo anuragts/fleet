@@ -36,3 +36,9 @@ BAD
 GOOD
 > ✅ My "new worktree" default was ignored when starting new threads on existing
 > worktrees. Super unintuitive. Now your preferences always apply.
+
+If the PR touches UI, the description needs screenshots: one for new UI, and
+two (before and a marked after) for changed or improved UI. Capture the before
+shot from the base branch before filing. Follow
+[ui-screenshots](/Users/anurag/kafka/fleet/skills/ui-screenshots/SKILL.md).
+Fallback: [GitHub](https://github.com/anuragts/fleet/blob/main/skills/ui-screenshots/SKILL.md).
