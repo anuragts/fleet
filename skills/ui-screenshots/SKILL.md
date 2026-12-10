@@ -17,6 +17,14 @@ file path.
   The before shows what was wrong; the after speaks for itself.
 - Mark the after shot too only when the change is very small, such as a 1px
   alignment or a subtle color, so the reader would miss it unmarked.
+- Capture at native resolution, losslessly. A browser extension's plain
+  `screenshot` action is a 1x JPEG, which blurs text on a retina display. Use
+  its `zoom` action on a region with `save_to_disk: true` and no `scale`
+  (scale shrinks the saved file too). `zoom` saves a PNG, but its output is
+  capped at about 1.2 megapixels, so crop to the area that shows the change:
+  a sheet, a row, a component. The result should be close to
+  `region × devicePixelRatio`; when it is not, shrink the region. Use
+  Playwright or CDP with `deviceScaleFactor: 2` when those are available.
 - Keep the marks out of the code. Draw them in the page right before capture
   and remove them right after:
 
