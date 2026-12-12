@@ -12,7 +12,7 @@ metadata:
 Help someone understand what changed and why in under 30 seconds. Write like
 a colleague explaining the change in plain, professional language.
 
-Apply [unslop](/Users/anurag/kafka/fleet/skills/unslop/SKILL.md) to every draft.
+Apply unslop at `/Users/anurag/kafka/fleet/skills/unslop/SKILL.md` on macOS or `/home/anurag/fleet/skills/unslop/SKILL.md` on Linux to every draft.
 Fallback: [GitHub](https://github.com/anuragts/fleet/blob/main/skills/unslop/SKILL.md).
 
 ## Default shape
@@ -25,7 +25,7 @@ Fallback: [GitHub](https://github.com/anuragts/fleet/blob/main/skills/unslop/SKI
 - For UI changes, add screenshots: one for new UI, and two for changed or
   improved UI (the before with the problem marked by a red box and an arrow,
   then a clean after). Follow "In PR descriptions" in
-  [ui-screenshots](/Users/anurag/kafka/fleet/skills/ui-screenshots/SKILL.md).
+  ui-screenshots at `/Users/anurag/kafka/fleet/skills/ui-screenshots/SKILL.md` on macOS or `/home/anurag/fleet/skills/ui-screenshots/SKILL.md` on Linux.
   Fallback: [GitHub](https://github.com/anuragts/fleet/blob/main/skills/ui-screenshots/SKILL.md).
 - End with one short verification line stating what actually passed. Say
   what remains unverified when it matters.
@@ -104,5 +104,5 @@ Update the title and description when authorized PR work changes their scope.
 Writing a draft does not itself authorize publishing it.
 
 For title conventions, read
-[file-pr](/Users/anurag/kafka/fleet/skills/file-pr/SKILL.md).
+file-pr at `/Users/anurag/kafka/fleet/skills/file-pr/SKILL.md` on macOS or `/home/anurag/fleet/skills/file-pr/SKILL.md` on Linux.
 Fallback: [GitHub](https://github.com/anuragts/fleet/blob/main/skills/file-pr/SKILL.md).

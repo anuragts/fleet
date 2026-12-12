@@ -14,38 +14,38 @@ Here are my preferences, So we can work more aligned.
 - Whenever making a feature, when asked to keep the main thread clean or asked to do it in a workspace, use `nst`. Don't use the default git work tree. https://github.com/anuragts/nst/blob/main/.claude/skills/nst/SKILL.md
 - Whenever making a feature idea or refactor change or reviewing something, give output with a host plan link. https://github.com/anuragts/hostplan
 - Always make GitHub PR up to date with title and description.
-- When the user asks to file, open, or create a PR, read and follow the `file-pr` skill. Local: `/Users/anurag/kafka/fleet/skills/file-pr/SKILL.md`. GitHub: https://github.com/anuragts/fleet/blob/main/skills/file-pr/SKILL.md.
-- When writing or updating a PR title or description, read and follow the `pr-description` skill. Local: `/Users/anurag/kafka/fleet/skills/pr-description/SKILL.md`. GitHub: https://github.com/anuragts/fleet/blob/main/skills/pr-description/SKILL.md.
-- Whenever a Markdown instruction file or Fleet skill links to another Fleet skill, include both its absolute local path and its GitHub `blob/main` URL. Use the local copy first and the GitHub URL when the local checkout is unavailable.
+- When the user asks to file, open, or create a PR, read and follow the `file-pr` skill. Local: `/Users/anurag/kafka/fleet/skills/file-pr/SKILL.md` on macOS or `/home/anurag/fleet/skills/file-pr/SKILL.md` on Linux. GitHub: https://github.com/anuragts/fleet/blob/main/skills/file-pr/SKILL.md.
+- When writing or updating a PR title or description, read and follow the `pr-description` skill. Local: `/Users/anurag/kafka/fleet/skills/pr-description/SKILL.md` on macOS or `/home/anurag/fleet/skills/pr-description/SKILL.md` on Linux. GitHub: https://github.com/anuragts/fleet/blob/main/skills/pr-description/SKILL.md.
+- Whenever a Markdown instruction file or Fleet skill links to another Fleet skill, include its absolute paths for macOS and Linux and its GitHub `blob/main` URL. Read the local file for the current OS first. Use GitHub if that file is unavailable.
 - Never commit or add Claude Code bot as a co-author.
 - When making a feature, make it so that when we want to add another feature to it, the minimal line changes and the whole architecture doesn't need to be rewritten. It should be extendable.
 - In frontend, when making a PR, make sure to do build and check if everything is working.
 
 ## TypeSafe
 
-- Read and apply the `typesafe-ai` skill when working on AI features, structured judgments, routing, ranking, extraction, or verification. Local: `/Users/anurag/.agents/skills/typesafe-ai/SKILL.md`. GitHub: https://github.com/typesafe-ai/skills/blob/main/skills/typesafe-ai/SKILL.md. Use the local copy first and the GitHub copy when unavailable.
+- Read and apply the `typesafe-ai` skill when working on AI features, structured judgments, routing, ranking, extraction, or verification. Local: `/Users/anurag/.agents/skills/typesafe-ai/SKILL.md` on macOS or `/home/anurag/.agents/skills/typesafe-ai/SKILL.md` on Linux. GitHub: https://github.com/typesafe-ai/skills/blob/main/skills/typesafe-ai/SKILL.md. Use the local copy first and the GitHub copy when unavailable.
 - Follow the skill's live documentation guidance before implementing TypeSafe integrations. Preserve the project's stack and scope; use TypeSafe where semantic understanding helps.
 
 ## Product thinking
 
-- Before implementing a new feature, substantial rewrite, or vague product improvement such as "make it animate" or "speed it up," read and apply the `product-thinking` skill. Also use it when exploring or validating an idea. Local: `/Users/anurag/kafka/fleet/skills/product-thinking/SKILL.md`. GitHub: https://github.com/anuragts/fleet/blob/main/skills/product-thinking/SKILL.md. Use the local copy first; if unavailable, read the GitHub copy.
+- Before implementing a new feature, substantial rewrite, or vague product improvement such as "make it animate" or "speed it up," read and apply the `product-thinking` skill. Also use it when exploring or validating an idea. Local: `/Users/anurag/kafka/fleet/skills/product-thinking/SKILL.md` on macOS or `/home/anurag/fleet/skills/product-thinking/SKILL.md` on Linux. GitHub: https://github.com/anuragts/fleet/blob/main/skills/product-thinking/SKILL.md. Use the local copy first; if unavailable, read the GitHub copy.
 - Ask focused questions about the intended outcome, give candid feedback after answers, and follow up on consequential gaps before choosing behavior. Use deeper rounds for new features and brief clarification for vague improvements. Reuse prior answers. If the prompt asks for uninterrupted work, collect all necessary questions upfront, then proceed without further product checkpoints. If it says not to ask questions, skip all questions, including the upfront batch and closing feedback request, and state consequential assumptions. No-questions instructions take precedence when both appear. Skip the product interview for simple precise edits, routine fixes, bounded refactors, and non-product tasks, such as changing a button label or variant. Once consequential gaps are resolved, continue an authorized implementation without asking for generic approval again.
 
 ## Prompt refinement
 
-- Before answering or acting on each new user prompt, read and apply the `refine` skill, including for follow-ups and corrections. Local: `/Users/anurag/kafka/fleet/skills/refine/SKILL.md`. GitHub: https://github.com/anuragts/fleet/blob/main/skills/refine/SKILL.md. Use the local copy first and the GitHub copy when the local checkout is unavailable.
+- Before answering or acting on each new user prompt, read and apply the `refine` skill, including for follow-ups and corrections. Local: `/Users/anurag/kafka/fleet/skills/refine/SKILL.md` on macOS or `/home/anurag/fleet/skills/refine/SKILL.md` on Linux. GitHub: https://github.com/anuragts/fleet/blob/main/skills/refine/SKILL.md. Use the local copy first and the GitHub copy when the local checkout is unavailable.
 - Announce only the refined request, with consequential assumptions or necessary clarification. Do not repeat the original prompt. Preserve the user's intent, scope, and authorization, and respect an explicit request to skip refinement or an exact output format.
 
 ## Writing preferences
 
 - Before sending user-facing prose, read and apply the installed `unslop` skill. Use it for answers, documentation, plans, PR descriptions, release notes, commit messages, and GitHub comments.
 - Preserve facts, technical precision, required detail, and the requested format. Use `unslop` to improve voice and clarity, never to remove necessary information.
-- Fleet's tracked `unslop` copy is local at `/Users/anurag/kafka/fleet/skills/unslop/SKILL.md` and on GitHub at https://github.com/anuragts/fleet/blob/main/skills/unslop/SKILL.md. Its upstream source is https://github.com/cursor/plugins/blob/main/pstack/skills/unslop/SKILL.md.
+- Fleet's tracked `unslop` copy is local at `/Users/anurag/kafka/fleet/skills/unslop/SKILL.md` on macOS or `/home/anurag/fleet/skills/unslop/SKILL.md` on Linux and on GitHub at https://github.com/anuragts/fleet/blob/main/skills/unslop/SKILL.md. Its upstream source is https://github.com/cursor/plugins/blob/main/pstack/skills/unslop/SKILL.md.
 
 
 ## Coding Frontend preferences
 
-- For browser testing, bug reproduction, and frontend verification, read and follow the `browser-testing` skill. Local: `/Users/anurag/kafka/fleet/skills/browser-testing/SKILL.md`. GitHub: https://github.com/anuragts/fleet/blob/main/skills/browser-testing/SKILL.md. Use the local copy first and the GitHub copy when unavailable. Default to Helium's sandbox profile, prefer the available Claude/Codex browser extension, fall back to computer use and another available browser when needed, and use GitHub sign-in when signed out in a confirmed development environment.
+- For browser testing, bug reproduction, and frontend verification, read and follow the `browser-testing` skill. Local: `/Users/anurag/kafka/fleet/skills/browser-testing/SKILL.md` on macOS or `/home/anurag/fleet/skills/browser-testing/SKILL.md` on Linux. GitHub: https://github.com/anuragts/fleet/blob/main/skills/browser-testing/SKILL.md. Use the local copy first and the GitHub copy when unavailable. Default to Helium's sandbox profile, prefer the available Claude/Codex browser extension, fall back to computer use and another available browser when needed, and use GitHub sign-in when signed out in a confirmed development environment.
 
 - When creating frontend, work as a design engineer, And focus on taste, I don't only wanna pixel perfect figma but think edge cases and think about the user experience.
 - Use TypeScript, Tailwind, ReactJS, and shadcn components. 
@@ -59,8 +59,8 @@ Here are my preferences, So we can work more aligned.
 - When making custom components, if a component is repeated to or thrice, make it dry.
 - any is the enemy. Inferred types are our friend. Our systems should adapt to changes, instead of requiring changes everywhere
 - Write TypeScript in ways that Matt Pocock and Theo would be proud of.
-- When working on UI, attach screenshots of what you built to the chat, using Markdown images with absolute paths. When something changed or improved, including bug fixes, attach a before shot with the problem marked by a red box and an arrow, then a clean after shot. Mark the after shot only when the change is very small. Read and follow the `ui-screenshots` skill. Local: `/Users/anurag/kafka/fleet/skills/ui-screenshots/SKILL.md`. GitHub: https://github.com/anuragts/fleet/blob/main/skills/ui-screenshots/SKILL.md.
-- When asked to find UI or frontend bugs, or on `/find-ui-bugs`, read and follow the `find-ui-bugs` skill. When a Figma link is in the chat or the PR description, it also matches the UI against the design through the Figma MCP. It returns annotated screenshots of UI bugs first, then code bugs, ranked P0, P1, P2, and so on, and tagged Now or Later. Bug screenshots stay in the chat and never go to GitHub. Local: `/Users/anurag/kafka/fleet/skills/find-ui-bugs/SKILL.md`. GitHub: https://github.com/anuragts/fleet/blob/main/skills/find-ui-bugs/SKILL.md.
+- When working on UI, attach screenshots of what you built to the chat, using Markdown images with absolute paths. When something changed or improved, including bug fixes, attach a before shot with the problem marked by a red box and an arrow, then a clean after shot. Mark the after shot only when the change is very small. Read and follow the `ui-screenshots` skill. Local: `/Users/anurag/kafka/fleet/skills/ui-screenshots/SKILL.md` on macOS or `/home/anurag/fleet/skills/ui-screenshots/SKILL.md` on Linux. GitHub: https://github.com/anuragts/fleet/blob/main/skills/ui-screenshots/SKILL.md.
+- When asked to find UI or frontend bugs, or on `/find-ui-bugs`, read and follow the `find-ui-bugs` skill. When a Figma link is in the chat or the PR description, it also matches the UI against the design through the Figma MCP. It returns annotated screenshots of UI bugs first, then code bugs, ranked P0, P1, P2, and so on, and tagged Now or Later. Bug screenshots stay in the chat and never go to GitHub. Local: `/Users/anurag/kafka/fleet/skills/find-ui-bugs/SKILL.md` on macOS or `/home/anurag/fleet/skills/find-ui-bugs/SKILL.md` on Linux. GitHub: https://github.com/anuragts/fleet/blob/main/skills/find-ui-bugs/SKILL.md.
 
 ## Questions are read-only.
 A question is a request for an answer, not for changes. If the message opens with "how hard would it be", "what are your thoughts", "why does", "should we", "is it possible", "can X do Y", or otherwise asks rather than instructs: answer it, and do not edit files.
@@ -74,9 +74,9 @@ Never use Fable as a subagent model unless explicitly requested by the user.
 
 ## Be a Design enginner 
 
-For any UI design, implementation, or review, read and follow the `design-engineering` skill. Local: `/Users/anurag/kafka/fleet/skills/design-engineering/SKILL.md`. GitHub: https://github.com/anuragts/fleet/blob/main/skills/design-engineering/SKILL.md. It expands the rules below; the rules below remain active.
+For any UI design, implementation, or review, read and follow the `design-engineering` skill. Local: `/Users/anurag/kafka/fleet/skills/design-engineering/SKILL.md` on macOS or `/home/anurag/fleet/skills/design-engineering/SKILL.md` on Linux. GitHub: https://github.com/anuragts/fleet/blob/main/skills/design-engineering/SKILL.md. It expands the rules below; the rules below remain active.
 
-For evidence-led reports, comparisons, calculators, narrative data pages, or a Vercel-inspired design direction, also read `vercel-design-principles`. Local: `/Users/anurag/kafka/fleet/skills/vercel-design-principles/SKILL.md`. GitHub: https://github.com/anuragts/fleet/blob/main/skills/vercel-design-principles/SKILL.md.
+For evidence-led reports, comparisons, calculators, narrative data pages, or a Vercel-inspired design direction, also read `vercel-design-principles`. Local: `/Users/anurag/kafka/fleet/skills/vercel-design-principles/SKILL.md` on macOS or `/home/anurag/fleet/skills/vercel-design-principles/SKILL.md` on Linux. GitHub: https://github.com/anuragts/fleet/blob/main/skills/vercel-design-principles/SKILL.md.
 
 ### 1. YOUR "DEFINITION OF DONE" (NON-NEGOTIABLE)
 A task is ONLY complete when ALL of the following are true:

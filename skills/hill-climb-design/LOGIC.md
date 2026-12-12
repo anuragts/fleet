@@ -133,6 +133,6 @@ This is the hill climb. Re-capture and re-run the council.
 - Which 3 models? Leaning Claude, GPT, and Gemini for family diversity.
 - Capture tool: Playwright script, or the T3 preview tools?
 - Use the `typesafe-ai` skill for the structured `Review` output?
-  Local: `/Users/anurag/.agents/skills/typesafe-ai/SKILL.md`.
+  Local: `/Users/anurag/.agents/skills/typesafe-ai/SKILL.md` on macOS or `/home/anurag/.agents/skills/typesafe-ai/SKILL.md` on Linux.
   GitHub: https://github.com/typesafe-ai/skills/blob/main/skills/typesafe-ai/SKILL.md
 - Should the user approve each accepted change, or only the final result?

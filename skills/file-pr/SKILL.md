@@ -41,5 +41,5 @@ If the PR touches UI, the description needs screenshots: one for new UI, and
 two (a before with the problem marked, then a clean after) for changed or
 improved UI. Capture the before
 shot from the base branch before filing. Follow
-[ui-screenshots](/Users/anurag/kafka/fleet/skills/ui-screenshots/SKILL.md).
+ui-screenshots at `/Users/anurag/kafka/fleet/skills/ui-screenshots/SKILL.md` on macOS or `/home/anurag/fleet/skills/ui-screenshots/SKILL.md` on Linux.
 Fallback: [GitHub](https://github.com/anuragts/fleet/blob/main/skills/ui-screenshots/SKILL.md).

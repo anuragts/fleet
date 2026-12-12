@@ -17,7 +17,7 @@ before creating new primitives or dependencies.
 For evidence-led reports, comparisons, calculators, narrative data pages, or a
 Vercel-inspired design direction, also read `vercel-design-principles`:
 
-- Local: `/Users/anurag/kafka/fleet/skills/vercel-design-principles/SKILL.md`
+- Local: `/Users/anurag/kafka/fleet/skills/vercel-design-principles/SKILL.md` on macOS or `/home/anurag/fleet/skills/vercel-design-principles/SKILL.md` on Linux
 - GitHub: https://github.com/anuragts/fleet/blob/main/skills/vercel-design-principles/SKILL.md
 
 ## Working method
@@ -283,7 +283,7 @@ support.
 
 Attach screenshots of the UI to the chat. For a fix or improvement, mark the
 problem in the before shot with a red box and an arrow, and keep the after clean. Follow the `ui-screenshots` skill.
-Local: `/Users/anurag/kafka/fleet/skills/ui-screenshots/SKILL.md`. GitHub:
+Local: `/Users/anurag/kafka/fleet/skills/ui-screenshots/SKILL.md` on macOS or `/home/anurag/fleet/skills/ui-screenshots/SKILL.md` on Linux. GitHub:
 https://github.com/anuragts/fleet/blob/main/skills/ui-screenshots/SKILL.md.
 
 ## Definition of done

@@ -21,7 +21,7 @@ changes, or the main screens when the branch has none.
 Choose and drive the browser with the `browser-testing` skill: Helium's
 sandbox profile first, then the available Claude or Codex browser extension,
 then computer use, then any other browser you can control. Local:
-`/Users/anurag/kafka/fleet/skills/browser-testing/SKILL.md`. GitHub:
+`/Users/anurag/kafka/fleet/skills/browser-testing/SKILL.md` on macOS or `/home/anurag/fleet/skills/browser-testing/SKILL.md` on Linux. GitHub:
 https://github.com/anuragts/fleet/blob/main/skills/browser-testing/SKILL.md.
 If no browser can be controlled, say so and run the code pass alone.
 
@@ -45,7 +45,7 @@ reproduce, or list it as unconfirmed.
 ### Annotated screenshots
 
 Capture each bug at native resolution, the way the `ui-screenshots` skill
-describes. Local: `/Users/anurag/kafka/fleet/skills/ui-screenshots/SKILL.md`.
+describes. Local: `/Users/anurag/kafka/fleet/skills/ui-screenshots/SKILL.md` on macOS or `/home/anurag/fleet/skills/ui-screenshots/SKILL.md` on Linux.
 GitHub: https://github.com/anuragts/fleet/blob/main/skills/ui-screenshots/SKILL.md.
 Crop to the part that shows the bug.
 

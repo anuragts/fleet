@@ -50,7 +50,7 @@ allowlist covers a range, the servers restart at most once in normal use.
 
 Pass `--no-open` when another tool drives the browser, such as the
 `browser-testing` skill. Local:
-`/Users/anurag/kafka/fleet/skills/browser-testing/SKILL.md`. GitHub:
+`/Users/anurag/kafka/fleet/skills/browser-testing/SKILL.md` on macOS or `/home/anurag/fleet/skills/browser-testing/SKILL.md` on Linux. GitHub:
 https://github.com/anuragts/fleet/blob/main/skills/browser-testing/SKILL.md.
 
 ## Caveats

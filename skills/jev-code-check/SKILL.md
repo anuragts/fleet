@@ -12,7 +12,7 @@ Jev does not search the filesystem, write fixes, or supply reasoning prose.
 ## Setup and invocation
 
 Requires Python 3.9+. No Python packages are required. Put your key in the
-gitignored file `/Users/anurag/kafka/fleet/.env/typesafe.env`:
+gitignored file `.env/typesafe.env` at the root of the Fleet checkout.
 
 ```dotenv
 TYPESAFE_API_KEY=
@@ -40,7 +40,7 @@ Follow explicit user scope; do not turn a focused check into a repository audit.
 
 Read the installed TypeSafe skill for model guidance:
 
-- Local: `/Users/anurag/.agents/skills/typesafe-ai/SKILL.md`
+- Local: `/Users/anurag/.agents/skills/typesafe-ai/SKILL.md` on macOS or `/home/anurag/.agents/skills/typesafe-ai/SKILL.md` on Linux
 - GitHub: https://github.com/typesafe-ai/skills/blob/main/skills/typesafe-ai/SKILL.md
 
 Before live use, check the current [API](https://docs.typesafe.ai/api) and
@@ -124,7 +124,7 @@ conclusions the coding agent independently confirmed.
 
 Read the repository conventions and the user's senior review skill:
 
-- Local: `/Users/anurag/.codex/skills/senior-code-review/SKILL.md`
+- Local: `/Users/anurag/.codex/skills/senior-code-review/SKILL.md` on macOS or `/home/anurag/.codex/skills/senior-code-review/SKILL.md` on Linux
 - If unavailable, ask for the user's rubric or use documented repository rules.
   Do not invent a remote location for this locally installed skill.
 

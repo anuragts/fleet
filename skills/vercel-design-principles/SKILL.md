@@ -176,19 +176,19 @@ result, not the private critique.
 
 Attach screenshots of the result to the chat. For a fix or improvement, mark
 the problem in the before shot with a red box and arrow, and keep the after clean. Follow the `ui-screenshots` skill.
-Local: `/Users/anurag/kafka/fleet/skills/ui-screenshots/SKILL.md`. GitHub:
+Local: `/Users/anurag/kafka/fleet/skills/ui-screenshots/SKILL.md` on macOS or `/home/anurag/fleet/skills/ui-screenshots/SKILL.md` on Linux. GitHub:
 https://github.com/anuragts/fleet/blob/main/skills/ui-screenshots/SKILL.md.
 
 ## Related guidance and source
 
 Use this with the `design-engineering` skill:
 
-- Local: `/Users/anurag/kafka/fleet/skills/design-engineering/SKILL.md`
+- Local: `/Users/anurag/kafka/fleet/skills/design-engineering/SKILL.md` on macOS or `/home/anurag/fleet/skills/design-engineering/SKILL.md` on Linux
 - GitHub: https://github.com/anuragts/fleet/blob/main/skills/design-engineering/SKILL.md
 
 For Vercel-authored report work, read the complete fetched source before acting:
 
-- Local: `/Users/anurag/kafka/fleet/skills/vercel-design-principles/references/vercel-design.md`
+- Local: `/Users/anurag/kafka/fleet/skills/vercel-design-principles/references/vercel-design.md` on macOS or `/home/anurag/fleet/skills/vercel-design-principles/references/vercel-design.md` on Linux
 - GitHub: https://github.com/anuragts/fleet/blob/main/skills/vercel-design-principles/references/vercel-design.md
 
 Original source: [Vercel design.md](https://vercel.com/design.md). The local

@@ -72,7 +72,7 @@ each image and use the URL you get back:
 1. Preferred: open the PR edit form in the browser, drop the image into the
    description field, and copy the `user-attachments` URL that GitHub inserts.
    Use the `browser-testing` skill to drive the browser. Local:
-   `/Users/anurag/kafka/fleet/skills/browser-testing/SKILL.md`. GitHub:
+   `/Users/anurag/kafka/fleet/skills/browser-testing/SKILL.md` on macOS or `/home/anurag/fleet/skills/browser-testing/SKILL.md` on Linux. GitHub:
    https://github.com/anuragts/fleet/blob/main/skills/browser-testing/SKILL.md.
 2. Fallback: commit the images to an orphan `pr-assets` branch and link them as
    `https://github.com/<owner>/<repo>/blob/pr-assets/<pr-number>/<name>.png?raw=true`.
