@@ -20,6 +20,12 @@ Vercel-inspired design direction, also read `vercel-design-principles`:
 - Local: `/Users/anurag/kafka/fleet/skills/vercel-design-principles/SKILL.md` on macOS or `/home/anurag/fleet/skills/vercel-design-principles/SKILL.md` on Linux
 - GitHub: https://github.com/anuragts/fleet/blob/main/skills/vercel-design-principles/SKILL.md
 
+To choose how far a feature should go beyond working correctly, or to recommend
+how a PR could show more care, also read `care`:
+
+- Local: `/Users/anurag/kafka/fleet/skills/care/SKILL.md` on macOS or `/home/anurag/fleet/skills/care/SKILL.md` on Linux
+- GitHub: https://github.com/anuragts/fleet/blob/main/skills/care/SKILL.md
+
 ## Working method
 
 1. Understand the user's job, the primary action, and the consequence of failure.

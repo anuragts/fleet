@@ -1,0 +1,4 @@
+interface:
+  display_name: "Care"
+  short_description: "Score a PR's care level and recommend how to raise it"
+  default_prompt: "Use $care to score the care level of this PR and recommend how to raise it."

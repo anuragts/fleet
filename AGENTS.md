@@ -77,6 +77,8 @@ Never use Fable as a subagent model unless explicitly requested by the user.
 
 For any UI design, implementation, or review, read and follow the `design-engineering` skill. Local: `/Users/anurag/kafka/fleet/skills/design-engineering/SKILL.md` on macOS or `/home/anurag/fleet/skills/design-engineering/SKILL.md` on Linux. GitHub: https://github.com/anuragts/fleet/blob/main/skills/design-engineering/SKILL.md. It expands the rules below; the rules below remain active.
 
+When designing or building a user-facing feature, when asked how to add more care to a PR, or on `/care`, read and follow the `care` skill. It defines the care levels, scores the current PR, and recommends how to raise it. It never edits code unless asked. Local: `/Users/anurag/kafka/fleet/skills/care/SKILL.md` on macOS or `/home/anurag/fleet/skills/care/SKILL.md` on Linux. GitHub: https://github.com/anuragts/fleet/blob/main/skills/care/SKILL.md.
+
 For evidence-led reports, comparisons, calculators, narrative data pages, or a Vercel-inspired design direction, also read `vercel-design-principles`. Local: `/Users/anurag/kafka/fleet/skills/vercel-design-principles/SKILL.md` on macOS or `/home/anurag/fleet/skills/vercel-design-principles/SKILL.md` on Linux. GitHub: https://github.com/anuragts/fleet/blob/main/skills/vercel-design-principles/SKILL.md.
 
 ### 1. YOUR "DEFINITION OF DONE" (NON-NEGOTIABLE)
