@@ -1,6 +1,6 @@
 ---
 name: review-fe-pr
-description: Review an entire frontend PR against the PR #109 code quality benchmark, refactor it toward 10/10 while preserving behavior and design, verify it, and score it before and after. Use when the user runs /review-fe-pr, or asks to review and refactor, clean up, or raise the code quality of a frontend PR. This edits code. For a bug report without edits, use find-ui-bugs.
+description: Review an entire frontend PR against the agno-os code quality benchmark PR, refactor it toward 10/10 while preserving behavior and design, verify it, and score it before and after. Use when the user runs /review-fe-pr, or asks to review and refactor, clean up, or raise the code quality of a frontend PR. This edits code. For a bug report without edits, use find-ui-bugs.
 ---
 
 # Review a frontend PR
