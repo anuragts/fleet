@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review FE PR"
+  short_description: "Review and refactor a frontend PR to a 10/10 quality bar"
+  default_prompt: "Use $review-fe-pr to review and refactor this frontend PR against the code quality benchmark."
