@@ -148,6 +148,60 @@ The same questions on an "Invite teammates" form give different answers:
 | 3 | Existing members are flagged while typing from the member list already loaded. The server still checks on submit |
 | 4 | Not applicable. Parsing a few addresses is cheap, so a worker would only add complexity |
 
+## How to add care
+
+### Find what is missing
+
+Use the feature as a person with a real goal, then ask:
+
+1. What did I have to work out, remember, or look up that the app already knew?
+2. What did I do twice, or do every time?
+3. Where did I hesitate because I could not tell what would happen?
+4. What did I type or paste that was reasonable and got rejected?
+5. Where did I wait, and did the app already have the answer?
+6. What did I lose when something failed, or when I left and came back?
+7. What else in the app got slower or jumped while this ran?
+
+Each honest answer is a candidate. If every answer is "nothing", the feature may
+already have enough care.
+
+### What to add
+
+Walk through the moments of the interaction and pick what fits. This is a menu,
+not a checklist. Most features need one to three of these.
+
+| Moment | What to add | Example | Level |
+| --- | --- | --- | --- |
+| Starting | A default taken from context | A new task opened from a project already has that project set | 1 |
+| Starting | Recent or likely choices first | The last three assignees sit above the full list | 1 |
+| Starting | An empty state that begins the job | "Import from CSV" instead of "No contacts" | 1 |
+| Deciding | The consequence before commitment | "Removes access for 12 people" on the confirm step | 1 |
+| Repeating | A shortcut, bulk action, or remembered choice | Select 20 rows and archive them once | 1 |
+| Recovering | Undo instead of a confirmation, when the action is reversible | "Archived. Undo" | 1 |
+| Recovering | Input that survives failure and navigation | A failed comment stays in the box with Retry | 1 |
+| Typing | Tolerance for real formats | A pasted `https://acme.com/t/482` finds task 482 | 2 |
+| Typing | Search by meaning, synonym, or typo | "dark" finds the Appearance setting | 2 |
+| Typing | Errors that offer the fix | "Did you mean gmail.com?" applies in one click | 2 |
+| Waiting | An answer from data already loaded | Filtering 200 loaded rows makes no request | 3 |
+| Waiting | An optimistic update with rollback | A star fills at once and reverts with a message on failure | 3 |
+| Waiting | Prefetch on clear intent | Hovering a row loads its detail | 3 |
+| Running | Cancellation of stale work | A slow result for "ab" never replaces "abc" | 4 |
+| Running | Heavy work split up or moved off the main thread | Parsing a large CSV does not freeze typing | 4 |
+| Running | Heavy code loaded only when needed | The chart library loads when the chart tab opens | 4 |
+
+### Choose what is worth adding
+
+- Start with the moment people hit most often, or the one where a mistake costs
+  the most.
+- Clear the lowest missing level first. Instant answers do not help when the
+  form asks the wrong question.
+- Prefer removing a step over explaining it. A tooltip is often a sign that the
+  design should change.
+- Reuse what the codebase already has before adding a dependency.
+- Keep it quiet. Care that needs an announcement, a tour, or an extra setting
+  usually adds work for the user.
+- Stop when the next addition costs more to maintain than it saves people.
+
 ## Scoring rules
 
 - Score the interaction, not the whole PR. A large PR may have several.
@@ -182,8 +236,8 @@ GitHub. Implement a recommendation only when the user asks for it.
    GitHub: https://github.com/anuragts/fleet/blob/main/skills/browser-testing/SKILL.md.
    If it cannot run, score from code and mark levels 3 and 4 as unmeasured.
 4. Score each interaction with evidence from `file:line` or observed behavior.
-5. Find what blocks the next level, then recommend the smallest change that
-   clears it. Continue upward only while the user benefit justifies the cost.
+5. Find what blocks the next level with the questions in "How to add care", then
+   recommend the smallest change that clears it. Continue upward only while the user benefit justifies the cost.
 6. Cut weak ideas. Three strong recommendations beat ten generic ones.
 
 Every recommendation must name the user moment it improves, the change and where
