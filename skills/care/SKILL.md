@@ -88,6 +88,66 @@ Evidence: a performance trace under 6x CPU throttle. A worker adds messaging,
 bundling, and debugging cost. If the work already fits comfortably inside a
 frame, staying on the main thread is the more careful choice.
 
+## Worked example: setting a due date in Linear
+
+Use this to calibrate what each level looks like. Today is Wed, 8 Oct in the
+example. The user opens a task's menu and picks "Set due date" (Shift+D).
+
+**Level 0.** A month calendar opens. The user finds the day and clicks it. It
+works, and most teams would ship it.
+
+**Level 1.** Linear opens this instead of a traditional calendar:
+
+```text
+┌──────────────────────────────────┐
+│ Try: 24h, 7 days, Feb 9          │
+├──────────────────────────────────┤
+│ Custom...                        │
+│ Tomorrow              Thu, 9 Oct │
+│ End of this week     Fri, 10 Oct │
+│ In one week          Wed, 15 Oct │
+└──────────────────────────────────┘
+```
+
+The author noticed that people think "tomorrow" or "end of this week", not in
+grid cells. Each option shows its real date, so nobody has to do the math.
+"Custom..." remains for everything else.
+
+**Level 2.** The same input understands natural language:
+
+```text
+┌──────────────────────────────────┐
+│ end of quarter                   │
+├──────────────────────────────────┤
+│ Wed, 31 Dec          in 3 months │
+└──────────────────────────────────┘
+```
+
+The user types the deadline as they would say it. The result shows both the
+exact date and the distance, so a wrong interpretation is caught before Enter.
+
+**Level 3.** All of this happens without a network request. Suggestions keep up
+with typing because there is no round trip to wait for.
+
+**Level 4.** The fuzzy matching runs in a web worker instead of on the main
+thread, which stays free for typing and other urgent UI work.
+
+Notice the order. Each level removes the next thing in the user's way: finding
+the day, translating the thought, waiting for the answer, and slowing down the
+rest of the app.
+
+### Apply the reasoning, not the date picker
+
+The same questions on an "Invite teammates" form give different answers:
+
+| Level | Invite teammates |
+| --- | --- |
+| 0 | One email field and a role menu send one invite at a time |
+| 1 | One field takes several people, and the role defaults to Member |
+| 2 | Pasting `Sam <sam@acme.com>, lee@acme.com` from an email client becomes two recipients, and a malformed address is marked without losing the rest |
+| 3 | Existing members are flagged while typing from the member list already loaded. The server still checks on submit |
+| 4 | Not applicable. Parsing a few addresses is cheap, so a worker would only add complexity |
+
 ## Scoring rules
 
 - Score the interaction, not the whole PR. A large PR may have several.
